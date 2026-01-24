@@ -93,6 +93,5 @@ Mentora uses a **full-stack JavaScript architecture** with a separated frontend 
 └── DEPLOYMENT.md           # Deployment guide
 
 ```
----
 ## Link
 https://mentora-y8gr.vercel.app?_vercel_share=1N0wKQjOBpuVhynnxQEEvPqWcCHcyvQx
