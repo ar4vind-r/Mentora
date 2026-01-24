@@ -1,4 +1,4 @@
-#Mentora – AI Personal Tutor
+# Mentora – AI Personal Tutor
 
 Mentora is an **AI-powered personal learning companion** designed to adapt to each student’s **unique learning pace**. Traditional classrooms follow a one-size-fits-all approach, but Mentora personalizes learning by understanding how fast or slow a student learns and teaching accordingly.
 
